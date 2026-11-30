@@ -3,6 +3,7 @@
   "title": "Seattle New Commercial Spaces",
   "homepage": "https://seattlecleanbook.com/reports/seattle-new-commercial-spaces/",
   "version": "2026-10",
+  "id": "https://doi.org/10.5281/zenodo.24675920",
   "description": "Monthly counts of new commercial spaces in Seattle (tenant build-outs started and finished, new businesses at commercial addresses), December 2025 to October 2026.",
   "licenses": [
     {
