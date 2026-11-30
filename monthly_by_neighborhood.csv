@@ -1,0 +1,538 @@
+month,signal,neighborhood,count
+2025-12,build_out_finished,Downtown,24
+2025-12,build_out_finished,South Lake Union,7
+2025-12,build_out_finished,Bitter Lake,5
+2025-12,build_out_finished,unknown,5
+2025-12,build_out_finished,SoDo,4
+2025-12,build_out_finished,Capitol Hill,3
+2025-12,build_out_finished,Central District,3
+2025-12,build_out_finished,Georgetown,3
+2025-12,build_out_finished,Mount Baker,3
+2025-12,build_out_finished,Ravenna,3
+2025-12,build_out_finished,University District,3
+2025-12,build_out_finished,Ballard,2
+2025-12,build_out_finished,Belltown,2
+2025-12,build_out_finished,Delridge,2
+2025-12,build_out_finished,Fremont,2
+2025-12,build_out_finished,Northgate,2
+2025-12,build_out_finished,Queen Anne,2
+2025-12,build_out_finished,Magnolia,1
+2025-12,build_out_finished,West Seattle,1
+2025-12,build_out_started,Downtown,5
+2025-12,build_out_started,South Lake Union,5
+2025-12,build_out_started,Central District,3
+2025-12,build_out_started,SoDo,3
+2025-12,build_out_started,unknown,3
+2025-12,build_out_started,Ballard,2
+2025-12,build_out_started,Bitter Lake,2
+2025-12,build_out_started,Northgate,2
+2025-12,build_out_started,Belltown,1
+2025-12,build_out_started,Capitol Hill,1
+2025-12,build_out_started,Delridge,1
+2025-12,build_out_started,Georgetown,1
+2025-12,build_out_started,Mount Baker,1
+2025-12,build_out_started,University District,1
+2025-12,new_business,Downtown,13
+2025-12,new_business,West Seattle,7
+2025-12,new_business,Ravenna,5
+2025-12,new_business,Columbia City,4
+2025-12,new_business,Mount Baker,4
+2025-12,new_business,Capitol Hill,3
+2025-12,new_business,Central District,3
+2025-12,new_business,Georgetown,3
+2025-12,new_business,South Lake Union,3
+2025-12,new_business,University District,3
+2025-12,new_business,Ballard,2
+2025-12,new_business,Fremont,2
+2025-12,new_business,Belltown,1
+2025-12,new_business,Northgate,1
+2025-12,new_business,Queen Anne,1
+2025-12,new_business,Rainier Beach,1
+2025-12,new_business,unknown,1
+2025-12,new_business,White Center,1
+2026-01,build_out_finished,Downtown,22
+2026-01,build_out_finished,South Lake Union,10
+2026-01,build_out_finished,unknown,7
+2026-01,build_out_finished,Belltown,4
+2026-01,build_out_finished,Georgetown,4
+2026-01,build_out_finished,SoDo,4
+2026-01,build_out_finished,Magnolia,3
+2026-01,build_out_finished,Mount Baker,3
+2026-01,build_out_finished,Ravenna,3
+2026-01,build_out_finished,University District,3
+2026-01,build_out_finished,West Seattle,3
+2026-01,build_out_finished,Ballard,2
+2026-01,build_out_finished,Capitol Hill,1
+2026-01,build_out_finished,Central District,1
+2026-01,build_out_finished,Columbia City,1
+2026-01,build_out_finished,Delridge,1
+2026-01,build_out_finished,Northgate,1
+2026-01,build_out_started,Downtown,4
+2026-01,build_out_started,South Lake Union,4
+2026-01,build_out_started,Belltown,3
+2026-01,build_out_started,Columbia City,2
+2026-01,build_out_started,SoDo,2
+2026-01,build_out_started,Ballard,1
+2026-01,build_out_started,Bitter Lake,1
+2026-01,build_out_started,Fremont,1
+2026-01,build_out_started,Georgetown,1
+2026-01,build_out_started,Northgate,1
+2026-01,new_business,Downtown,38
+2026-01,new_business,Ballard,29
+2026-01,new_business,Capitol Hill,14
+2026-01,new_business,Fremont,13
+2026-01,new_business,South Lake Union,12
+2026-01,new_business,University District,12
+2026-01,new_business,Columbia City,10
+2026-01,new_business,Central District,8
+2026-01,new_business,Ravenna,7
+2026-01,new_business,West Seattle,7
+2026-01,new_business,Belltown,6
+2026-01,new_business,Northgate,6
+2026-01,new_business,Delridge,5
+2026-01,new_business,Georgetown,5
+2026-01,new_business,Mount Baker,4
+2026-01,new_business,SoDo,4
+2026-01,new_business,Bitter Lake,3
+2026-01,new_business,Queen Anne,3
+2026-01,new_business,Magnolia,2
+2026-01,new_business,Rainier Beach,1
+2026-01,new_business,unknown,1
+2026-01,new_business,White Center,1
+2026-02,build_out_finished,Downtown,24
+2026-02,build_out_finished,South Lake Union,7
+2026-02,build_out_finished,Ballard,6
+2026-02,build_out_finished,Columbia City,4
+2026-02,build_out_finished,Belltown,3
+2026-02,build_out_finished,Bitter Lake,2
+2026-02,build_out_finished,Central District,2
+2026-02,build_out_finished,Ravenna,2
+2026-02,build_out_finished,SoDo,2
+2026-02,build_out_finished,University District,2
+2026-02,build_out_finished,unknown,2
+2026-02,build_out_finished,Delridge,1
+2026-02,build_out_finished,Fremont,1
+2026-02,build_out_finished,Georgetown,1
+2026-02,build_out_finished,Mount Baker,1
+2026-02,build_out_finished,Northgate,1
+2026-02,build_out_finished,West Seattle,1
+2026-02,build_out_started,South Lake Union,5
+2026-02,build_out_started,unknown,5
+2026-02,build_out_started,Downtown,4
+2026-02,build_out_started,Central District,3
+2026-02,build_out_started,Georgetown,3
+2026-02,build_out_started,Belltown,2
+2026-02,build_out_started,Ballard,1
+2026-02,build_out_started,Bitter Lake,1
+2026-02,build_out_started,Capitol Hill,1
+2026-02,build_out_started,Columbia City,1
+2026-02,build_out_started,Magnolia,1
+2026-02,build_out_started,Ravenna,1
+2026-02,build_out_started,SoDo,1
+2026-02,build_out_started,University District,1
+2026-02,build_out_started,West Seattle,1
+2026-02,new_business,Downtown,10
+2026-02,new_business,Belltown,7
+2026-02,new_business,Ballard,5
+2026-02,new_business,Capitol Hill,5
+2026-02,new_business,Columbia City,5
+2026-02,new_business,Fremont,5
+2026-02,new_business,Central District,4
+2026-02,new_business,Georgetown,3
+2026-02,new_business,Mount Baker,3
+2026-02,new_business,West Seattle,3
+2026-02,new_business,Delridge,2
+2026-02,new_business,Northgate,2
+2026-02,new_business,University District,2
+2026-02,new_business,Bitter Lake,1
+2026-02,new_business,Magnolia,1
+2026-03,build_out_finished,Downtown,9
+2026-03,build_out_finished,South Lake Union,7
+2026-03,build_out_finished,unknown,7
+2026-03,build_out_finished,Fremont,6
+2026-03,build_out_finished,University District,6
+2026-03,build_out_finished,Ballard,5
+2026-03,build_out_finished,Belltown,3
+2026-03,build_out_finished,Georgetown,3
+2026-03,build_out_finished,Northgate,3
+2026-03,build_out_finished,Queen Anne,3
+2026-03,build_out_finished,Central District,2
+2026-03,build_out_finished,Delridge,2
+2026-03,build_out_finished,SoDo,2
+2026-03,build_out_finished,Magnolia,1
+2026-03,build_out_finished,Mount Baker,1
+2026-03,build_out_finished,Ravenna,1
+2026-03,build_out_finished,West Seattle,1
+2026-03,build_out_started,Downtown,11
+2026-03,build_out_started,Belltown,9
+2026-03,build_out_started,South Lake Union,6
+2026-03,build_out_started,Ballard,2
+2026-03,build_out_started,Capitol Hill,2
+2026-03,build_out_started,Columbia City,2
+2026-03,build_out_started,Georgetown,2
+2026-03,build_out_started,Queen Anne,2
+2026-03,build_out_started,Ravenna,2
+2026-03,build_out_started,unknown,2
+2026-03,build_out_started,West Seattle,2
+2026-03,build_out_started,SoDo,1
+2026-03,build_out_started,University District,1
+2026-03,new_business,Downtown,9
+2026-03,new_business,South Lake Union,8
+2026-03,new_business,Fremont,7
+2026-03,new_business,Ballard,5
+2026-03,new_business,Capitol Hill,5
+2026-03,new_business,Northgate,4
+2026-03,new_business,University District,4
+2026-03,new_business,West Seattle,4
+2026-03,new_business,Bitter Lake,3
+2026-03,new_business,Columbia City,3
+2026-03,new_business,Queen Anne,3
+2026-03,new_business,Ravenna,3
+2026-03,new_business,Belltown,2
+2026-03,new_business,Central District,2
+2026-03,new_business,Delridge,2
+2026-03,new_business,Georgetown,2
+2026-03,new_business,Mount Baker,1
+2026-03,new_business,Rainier Beach,1
+2026-03,new_business,SoDo,1
+2026-04,build_out_finished,Downtown,16
+2026-04,build_out_finished,South Lake Union,12
+2026-04,build_out_finished,Belltown,5
+2026-04,build_out_finished,University District,5
+2026-04,build_out_finished,Central District,3
+2026-04,build_out_finished,Ballard,2
+2026-04,build_out_finished,Columbia City,2
+2026-04,build_out_finished,Fremont,2
+2026-04,build_out_finished,Georgetown,2
+2026-04,build_out_finished,Capitol Hill,1
+2026-04,build_out_finished,Magnolia,1
+2026-04,build_out_finished,Queen Anne,1
+2026-04,build_out_finished,SoDo,1
+2026-04,build_out_finished,unknown,1
+2026-04,build_out_started,Downtown,12
+2026-04,build_out_started,South Lake Union,8
+2026-04,build_out_started,Belltown,4
+2026-04,build_out_started,unknown,3
+2026-04,build_out_started,Bitter Lake,2
+2026-04,build_out_started,Delridge,2
+2026-04,build_out_started,West Seattle,2
+2026-04,build_out_started,Ballard,1
+2026-04,build_out_started,Capitol Hill,1
+2026-04,build_out_started,Central District,1
+2026-04,build_out_started,Columbia City,1
+2026-04,build_out_started,Fremont,1
+2026-04,build_out_started,Georgetown,1
+2026-04,build_out_started,Mount Baker,1
+2026-04,build_out_started,Rainier Beach,1
+2026-04,new_business,Downtown,16
+2026-04,new_business,Central District,12
+2026-04,new_business,Ballard,9
+2026-04,new_business,Capitol Hill,7
+2026-04,new_business,South Lake Union,7
+2026-04,new_business,Columbia City,6
+2026-04,new_business,Fremont,6
+2026-04,new_business,Belltown,5
+2026-04,new_business,Mount Baker,4
+2026-04,new_business,Northgate,4
+2026-04,new_business,University District,4
+2026-04,new_business,West Seattle,4
+2026-04,new_business,Bitter Lake,2
+2026-04,new_business,Ravenna,2
+2026-04,new_business,Delridge,1
+2026-04,new_business,Georgetown,1
+2026-04,new_business,Magnolia,1
+2026-04,new_business,SoDo,1
+2026-04,new_business,White Center,1
+2026-05,build_out_finished,Downtown,25
+2026-05,build_out_finished,SoDo,8
+2026-05,build_out_finished,unknown,8
+2026-05,build_out_finished,Belltown,6
+2026-05,build_out_finished,Bitter Lake,3
+2026-05,build_out_finished,Georgetown,3
+2026-05,build_out_finished,Ravenna,3
+2026-05,build_out_finished,Fremont,2
+2026-05,build_out_finished,Queen Anne,2
+2026-05,build_out_finished,West Seattle,2
+2026-05,build_out_finished,Ballard,1
+2026-05,build_out_finished,Columbia City,1
+2026-05,build_out_finished,Delridge,1
+2026-05,build_out_finished,Magnolia,1
+2026-05,build_out_finished,South Lake Union,1
+2026-05,build_out_finished,University District,1
+2026-05,build_out_finished,White Center,1
+2026-05,build_out_started,Downtown,6
+2026-05,build_out_started,South Lake Union,3
+2026-05,build_out_started,West Seattle,3
+2026-05,build_out_started,Ballard,2
+2026-05,build_out_started,Fremont,2
+2026-05,build_out_started,SoDo,2
+2026-05,build_out_started,University District,2
+2026-05,build_out_started,unknown,2
+2026-05,build_out_started,Belltown,1
+2026-05,build_out_started,Capitol Hill,1
+2026-05,build_out_started,Central District,1
+2026-05,build_out_started,Mount Baker,1
+2026-05,new_business,Downtown,14
+2026-05,new_business,South Lake Union,10
+2026-05,new_business,Capitol Hill,9
+2026-05,new_business,Central District,7
+2026-05,new_business,Columbia City,7
+2026-05,new_business,University District,7
+2026-05,new_business,Ballard,6
+2026-05,new_business,Fremont,5
+2026-05,new_business,Mount Baker,4
+2026-05,new_business,Ravenna,4
+2026-05,new_business,Georgetown,3
+2026-05,new_business,Queen Anne,3
+2026-05,new_business,West Seattle,3
+2026-05,new_business,Belltown,2
+2026-05,new_business,SoDo,2
+2026-05,new_business,Bitter Lake,1
+2026-05,new_business,Delridge,1
+2026-06,build_out_finished,Downtown,22
+2026-06,build_out_finished,South Lake Union,8
+2026-06,build_out_finished,Belltown,3
+2026-06,build_out_finished,Capitol Hill,3
+2026-06,build_out_finished,University District,3
+2026-06,build_out_finished,Bitter Lake,2
+2026-06,build_out_finished,Fremont,2
+2026-06,build_out_finished,Georgetown,2
+2026-06,build_out_finished,Northgate,2
+2026-06,build_out_finished,unknown,2
+2026-06,build_out_finished,Central District,1
+2026-06,build_out_finished,Columbia City,1
+2026-06,build_out_finished,Magnolia,1
+2026-06,build_out_finished,Mount Baker,1
+2026-06,build_out_finished,Ravenna,1
+2026-06,build_out_finished,SoDo,1
+2026-06,build_out_started,Downtown,14
+2026-06,build_out_started,South Lake Union,4
+2026-06,build_out_started,Belltown,3
+2026-06,build_out_started,Georgetown,3
+2026-06,build_out_started,unknown,3
+2026-06,build_out_started,Ballard,2
+2026-06,build_out_started,Central District,2
+2026-06,build_out_started,Columbia City,2
+2026-06,build_out_started,Northgate,2
+2026-06,build_out_started,SoDo,2
+2026-06,build_out_started,University District,2
+2026-06,build_out_started,Bitter Lake,1
+2026-06,build_out_started,Delridge,1
+2026-06,build_out_started,Ravenna,1
+2026-06,build_out_started,West Seattle,1
+2026-06,new_business,Downtown,22
+2026-06,new_business,Fremont,6
+2026-06,new_business,South Lake Union,6
+2026-06,new_business,Georgetown,5
+2026-06,new_business,Mount Baker,5
+2026-06,new_business,Northgate,5
+2026-06,new_business,University District,5
+2026-06,new_business,Ballard,4
+2026-06,new_business,Belltown,4
+2026-06,new_business,Capitol Hill,4
+2026-06,new_business,Central District,4
+2026-06,new_business,Columbia City,3
+2026-06,new_business,Magnolia,3
+2026-06,new_business,Queen Anne,3
+2026-06,new_business,Bitter Lake,2
+2026-06,new_business,West Seattle,2
+2026-06,new_business,Ravenna,1
+2026-06,new_business,SoDo,1
+2026-06,new_business,White Center,1
+2026-07,build_out_finished,Downtown,11
+2026-07,build_out_finished,Belltown,6
+2026-07,build_out_finished,Georgetown,4
+2026-07,build_out_finished,South Lake Union,4
+2026-07,build_out_finished,University District,4
+2026-07,build_out_finished,Fremont,3
+2026-07,build_out_finished,Northgate,3
+2026-07,build_out_finished,Ballard,2
+2026-07,build_out_finished,Central District,2
+2026-07,build_out_finished,Mount Baker,2
+2026-07,build_out_finished,Capitol Hill,1
+2026-07,build_out_finished,Delridge,1
+2026-07,build_out_finished,Queen Anne,1
+2026-07,build_out_finished,Ravenna,1
+2026-07,build_out_finished,unknown,1
+2026-07,build_out_finished,West Seattle,1
+2026-07,build_out_started,unknown,9
+2026-07,build_out_started,Downtown,8
+2026-07,build_out_started,Belltown,6
+2026-07,build_out_started,South Lake Union,5
+2026-07,build_out_started,University District,2
+2026-07,build_out_started,Ballard,1
+2026-07,build_out_started,Bitter Lake,1
+2026-07,build_out_started,Capitol Hill,1
+2026-07,build_out_started,Central District,1
+2026-07,build_out_started,Fremont,1
+2026-07,build_out_started,Georgetown,1
+2026-07,build_out_started,Northgate,1
+2026-07,build_out_started,Queen Anne,1
+2026-07,build_out_started,Ravenna,1
+2026-07,build_out_started,SoDo,1
+2026-07,build_out_started,West Seattle,1
+2026-07,new_business,Downtown,15
+2026-07,new_business,Central District,9
+2026-07,new_business,Fremont,7
+2026-07,new_business,West Seattle,7
+2026-07,new_business,Ballard,6
+2026-07,new_business,Belltown,6
+2026-07,new_business,University District,6
+2026-07,new_business,Capitol Hill,5
+2026-07,new_business,Queen Anne,5
+2026-07,new_business,Mount Baker,4
+2026-07,new_business,Ravenna,4
+2026-07,new_business,South Lake Union,4
+2026-07,new_business,Columbia City,3
+2026-07,new_business,Georgetown,3
+2026-07,new_business,Northgate,3
+2026-07,new_business,Bitter Lake,1
+2026-07,new_business,Magnolia,1
+2026-07,new_business,SoDo,1
+2026-07,new_business,White Center,1
+2026-08,build_out_finished,Downtown,29
+2026-08,build_out_finished,unknown,5
+2026-08,build_out_finished,Belltown,3
+2026-08,build_out_finished,Capitol Hill,3
+2026-08,build_out_finished,Columbia City,3
+2026-08,build_out_finished,South Lake Union,3
+2026-08,build_out_finished,University District,3
+2026-08,build_out_finished,Bitter Lake,2
+2026-08,build_out_finished,Fremont,2
+2026-08,build_out_finished,Mount Baker,2
+2026-08,build_out_finished,SoDo,2
+2026-08,build_out_finished,Ballard,1
+2026-08,build_out_finished,Central District,1
+2026-08,build_out_finished,Georgetown,1
+2026-08,build_out_finished,Ravenna,1
+2026-08,build_out_finished,West Seattle,1
+2026-08,build_out_started,Downtown,28
+2026-08,build_out_started,South Lake Union,8
+2026-08,build_out_started,unknown,8
+2026-08,build_out_started,Belltown,4
+2026-08,build_out_started,Fremont,4
+2026-08,build_out_started,Central District,3
+2026-08,build_out_started,Capitol Hill,2
+2026-08,build_out_started,Columbia City,2
+2026-08,build_out_started,Northgate,2
+2026-08,build_out_started,Queen Anne,2
+2026-08,build_out_started,University District,2
+2026-08,build_out_started,West Seattle,2
+2026-08,build_out_started,Ballard,1
+2026-08,build_out_started,Ravenna,1
+2026-08,new_business,Downtown,12
+2026-08,new_business,Ballard,8
+2026-08,new_business,South Lake Union,6
+2026-08,new_business,Belltown,5
+2026-08,new_business,Capitol Hill,4
+2026-08,new_business,Central District,3
+2026-08,new_business,Fremont,3
+2026-08,new_business,Northgate,3
+2026-08,new_business,Ravenna,3
+2026-08,new_business,SoDo,3
+2026-08,new_business,University District,3
+2026-08,new_business,West Seattle,3
+2026-08,new_business,Georgetown,2
+2026-08,new_business,Queen Anne,2
+2026-08,new_business,Bitter Lake,1
+2026-08,new_business,Columbia City,1
+2026-08,new_business,Magnolia,1
+2026-08,new_business,Mount Baker,1
+2026-09,build_out_finished,Downtown,22
+2026-09,build_out_finished,unknown,7
+2026-09,build_out_finished,South Lake Union,6
+2026-09,build_out_finished,Central District,5
+2026-09,build_out_finished,Belltown,3
+2026-09,build_out_finished,Capitol Hill,3
+2026-09,build_out_finished,Columbia City,3
+2026-09,build_out_finished,Fremont,3
+2026-09,build_out_finished,Ballard,2
+2026-09,build_out_finished,Northgate,2
+2026-09,build_out_finished,Queen Anne,2
+2026-09,build_out_finished,University District,2
+2026-09,build_out_finished,Bitter Lake,1
+2026-09,build_out_finished,Georgetown,1
+2026-09,build_out_finished,Mount Baker,1
+2026-09,build_out_finished,Ravenna,1
+2026-09,build_out_finished,Tukwila,1
+2026-09,build_out_started,Downtown,18
+2026-09,build_out_started,Belltown,7
+2026-09,build_out_started,South Lake Union,6
+2026-09,build_out_started,Ballard,4
+2026-09,build_out_started,Northgate,3
+2026-09,build_out_started,University District,3
+2026-09,build_out_started,Fremont,2
+2026-09,build_out_started,Georgetown,2
+2026-09,build_out_started,West Seattle,2
+2026-09,build_out_started,Capitol Hill,1
+2026-09,build_out_started,Central District,1
+2026-09,build_out_started,Columbia City,1
+2026-09,build_out_started,Queen Anne,1
+2026-09,build_out_started,SoDo,1
+2026-09,build_out_started,unknown,1
+2026-09,new_business,Downtown,19
+2026-09,new_business,Ballard,9
+2026-09,new_business,Capitol Hill,7
+2026-09,new_business,Fremont,6
+2026-09,new_business,Belltown,5
+2026-09,new_business,Northgate,5
+2026-09,new_business,University District,5
+2026-09,new_business,Central District,4
+2026-09,new_business,Ravenna,4
+2026-09,new_business,South Lake Union,4
+2026-09,new_business,West Seattle,4
+2026-09,new_business,Queen Anne,3
+2026-09,new_business,SoDo,2
+2026-09,new_business,Columbia City,1
+2026-09,new_business,Georgetown,1
+2026-09,new_business,Magnolia,1
+2026-09,new_business,White Center,1
+2026-10,build_out_finished,Downtown,9
+2026-10,build_out_finished,South Lake Union,8
+2026-10,build_out_finished,Fremont,5
+2026-10,build_out_finished,University District,5
+2026-10,build_out_finished,Belltown,3
+2026-10,build_out_finished,unknown,3
+2026-10,build_out_finished,SoDo,2
+2026-10,build_out_finished,West Seattle,2
+2026-10,build_out_finished,Bitter Lake,1
+2026-10,build_out_finished,Central District,1
+2026-10,build_out_finished,Columbia City,1
+2026-10,build_out_finished,Georgetown,1
+2026-10,build_out_finished,Magnolia,1
+2026-10,build_out_finished,Northgate,1
+2026-10,build_out_finished,Queen Anne,1
+2026-10,build_out_finished,Ravenna,1
+2026-10,build_out_started,Downtown,19
+2026-10,build_out_started,Belltown,15
+2026-10,build_out_started,University District,6
+2026-10,build_out_started,Queen Anne,4
+2026-10,build_out_started,South Lake Union,4
+2026-10,build_out_started,unknown,4
+2026-10,build_out_started,Columbia City,3
+2026-10,build_out_started,Fremont,3
+2026-10,build_out_started,Georgetown,3
+2026-10,build_out_started,Mount Baker,3
+2026-10,build_out_started,Ballard,2
+2026-10,build_out_started,Capitol Hill,2
+2026-10,build_out_started,Central District,1
+2026-10,build_out_started,Ravenna,1
+2026-10,build_out_started,SoDo,1
+2026-10,new_business,Downtown,20
+2026-10,new_business,Ballard,9
+2026-10,new_business,Fremont,9
+2026-10,new_business,West Seattle,8
+2026-10,new_business,South Lake Union,7
+2026-10,new_business,Central District,5
+2026-10,new_business,Capitol Hill,4
+2026-10,new_business,University District,4
+2026-10,new_business,Bitter Lake,3
+2026-10,new_business,Ravenna,3
+2026-10,new_business,Belltown,2
+2026-10,new_business,Columbia City,2
+2026-10,new_business,Delridge,2
+2026-10,new_business,Magnolia,2
+2026-10,new_business,Mount Baker,1
+2026-10,new_business,Northgate,1
+2026-10,new_business,Queen Anne,1
+2026-10,new_business,SoDo,1

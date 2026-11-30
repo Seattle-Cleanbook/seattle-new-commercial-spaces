@@ -1,0 +1,57 @@
+{
+  "name": "seattle-new-commercial-spaces",
+  "title": "Seattle New Commercial Spaces",
+  "homepage": "https://seattlecleanbook.com/reports/seattle-new-commercial-spaces/",
+  "version": "2026-10",
+  "description": "Monthly counts of new commercial spaces in Seattle (tenant build-outs started and finished, new businesses at commercial addresses), December 2025 to October 2026.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "City of Seattle Open Data",
+      "path": "https://data.seattle.gov/"
+    },
+    {
+      "title": "King County Assessor"
+    }
+  ],
+  "keywords": [
+    "seattle",
+    "commercial real estate",
+    "tenant improvement",
+    "building permits",
+    "business licenses",
+    "open data"
+  ],
+  "resources": [
+    {
+      "name": "monthly_totals",
+      "path": "monthly_totals.csv",
+      "title": "Monthly totals",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "monthly_by_facility_type",
+      "path": "monthly_by_facility_type.csv",
+      "title": "Monthly counts by facility type",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "monthly_by_neighborhood",
+      "path": "monthly_by_neighborhood.csv",
+      "title": "Monthly counts by neighborhood",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    }
+  ]
+}
