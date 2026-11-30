@@ -1,0 +1,33 @@
+{
+  "title": "Seattle New Commercial Spaces: monthly counts from public records",
+  "upload_type": "dataset",
+  "description": "<p>Monthly counts of new commercial spaces in Seattle, Washington: tenant build-outs started and finished (City of Seattle commercial building permits) and new businesses registered at commercial addresses (Seattle business licenses), by facility type and neighborhood, December 2025 to October 2026. Totals only: no businesses, people or addresses.</p><p>Report with charts and method: <a href=\"https://seattlecleanbook.com/reports/seattle-new-commercial-spaces/\">https://seattlecleanbook.com/reports/seattle-new-commercial-spaces/</a></p>",
+  "creators": [
+    {
+      "name": "CleanBook Seattle"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Seattle",
+    "commercial real estate",
+    "tenant improvement",
+    "building permits",
+    "business licenses",
+    "open data"
+  ],
+  "version": "2026-10",
+  "related_identifiers": [
+    {
+      "identifier": "https://seattlecleanbook.com/reports/seattle-new-commercial-spaces/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Seattle-Cleanbook/seattle-new-commercial-spaces",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
