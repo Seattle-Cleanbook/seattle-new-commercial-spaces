@@ -11,7 +11,7 @@ license: CC-BY-4.0
 url: "https://seattlecleanbook.com/reports/seattle-new-commercial-spaces/"
 repository-code: "https://github.com/Seattle-Cleanbook/seattle-new-commercial-spaces"
 doi: "10.5281/zenodo.24675920"
-abstract: "Monthly counts of new commercial spaces in Seattle (tenant build-outs and new businesses at commercial addresses) from City of Seattle permit and business license records, December 2025 to October 2026."
+abstract: "Monthly counts of tenant build-outs and new businesses at commercial addresses in Seattle from City of Seattle permit and business license records, December 2025 to October 2026."
 keywords:
   - "Seattle"
   - "commercial real estate"

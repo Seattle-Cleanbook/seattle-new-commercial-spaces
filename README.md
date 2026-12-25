@@ -2,10 +2,10 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24675920.svg)](https://doi.org/10.5281/zenodo.24675920)
 
-Monthly counts of new commercial spaces in Seattle, Washington: tenant build-outs started and finished, and new businesses registered at commercial addresses. Built from City of Seattle permit and business license records, with building attributes from the King County Assessor.
+Monthly counts of commercial activity in Seattle, Washington: tenant build-outs started and finished, and new businesses registered at commercial addresses. Built from City of Seattle permit and business license records, with building attributes from the King County Assessor.
 
 - **Coverage:** December 2025 to October 2026, updated monthly around the 28th.
-- **Latest month (October 2026):** 200 new or newly built-out spaces: 71 build-outs started, 45 finished, 84 new businesses.
+- **Latest month (October 2026):** 200 build-outs and new businesses: 71 build-outs started, 45 finished, 84 new businesses.
 - **Report with charts:** https://seattlecleanbook.com/reports/seattle-new-commercial-spaces/
 - **DOI (all versions):** [10.5281/zenodo.24675920](https://doi.org/10.5281/zenodo.24675920), archived on Zenodo
 
