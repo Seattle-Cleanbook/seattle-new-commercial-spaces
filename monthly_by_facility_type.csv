@@ -144,3 +144,17 @@ month,signal,facility_type,count
 2026-10,new_business,restaurant,14
 2026-10,new_business,office,10
 2026-10,new_business,warehouse,2
+2026-11,build_out_finished,office,34
+2026-11,build_out_finished,retail,7
+2026-11,build_out_finished,warehouse,6
+2026-11,build_out_finished,medical,2
+2026-11,build_out_finished,restaurant,2
+2026-11,build_out_started,office,52
+2026-11,build_out_started,retail,6
+2026-11,build_out_started,warehouse,4
+2026-11,build_out_started,medical,2
+2026-11,build_out_started,restaurant,1
+2026-11,new_business,retail,19
+2026-11,new_business,office,12
+2026-11,new_business,medical,11
+2026-11,new_business,restaurant,11

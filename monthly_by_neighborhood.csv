@@ -536,3 +536,52 @@ month,signal,neighborhood,count
 2026-10,new_business,Northgate,1
 2026-10,new_business,Queen Anne,1
 2026-10,new_business,SoDo,1
+2026-11,build_out_finished,Downtown,15
+2026-11,build_out_finished,unknown,7
+2026-11,build_out_finished,Fremont,6
+2026-11,build_out_finished,Belltown,3
+2026-11,build_out_finished,Ravenna,3
+2026-11,build_out_finished,SoDo,3
+2026-11,build_out_finished,Capitol Hill,2
+2026-11,build_out_finished,Northgate,2
+2026-11,build_out_finished,Queen Anne,2
+2026-11,build_out_finished,University District,2
+2026-11,build_out_finished,West Seattle,2
+2026-11,build_out_finished,Columbia City,1
+2026-11,build_out_finished,Delridge,1
+2026-11,build_out_finished,Georgetown,1
+2026-11,build_out_finished,South Lake Union,1
+2026-11,build_out_started,Downtown,19
+2026-11,build_out_started,South Lake Union,13
+2026-11,build_out_started,University District,7
+2026-11,build_out_started,Belltown,5
+2026-11,build_out_started,Capitol Hill,4
+2026-11,build_out_started,Central District,3
+2026-11,build_out_started,Northgate,3
+2026-11,build_out_started,Columbia City,2
+2026-11,build_out_started,Ballard,1
+2026-11,build_out_started,Fremont,1
+2026-11,build_out_started,Georgetown,1
+2026-11,build_out_started,Magnolia,1
+2026-11,build_out_started,Mount Baker,1
+2026-11,build_out_started,Ravenna,1
+2026-11,build_out_started,SoDo,1
+2026-11,build_out_started,unknown,1
+2026-11,build_out_started,West Seattle,1
+2026-11,new_business,Downtown,7
+2026-11,new_business,South Lake Union,6
+2026-11,new_business,Ballard,5
+2026-11,new_business,Capitol Hill,5
+2026-11,new_business,Belltown,4
+2026-11,new_business,Fremont,4
+2026-11,new_business,Bitter Lake,3
+2026-11,new_business,Northgate,3
+2026-11,new_business,University District,3
+2026-11,new_business,West Seattle,3
+2026-11,new_business,Central District,2
+2026-11,new_business,Columbia City,2
+2026-11,new_business,Ravenna,2
+2026-11,new_business,Mount Baker,1
+2026-11,new_business,Queen Anne,1
+2026-11,new_business,Rainier Beach,1
+2026-11,new_business,SoDo,1

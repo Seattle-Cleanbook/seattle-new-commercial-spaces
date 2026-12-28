@@ -4,8 +4,8 @@
 
 Monthly counts of commercial activity in Seattle, Washington: tenant build-outs started and finished, and new businesses registered at commercial addresses. Built from City of Seattle permit and business license records, with building attributes from the King County Assessor.
 
-- **Coverage:** December 2025 to October 2026, updated monthly around the 28th.
-- **Latest month (October 2026):** 200 build-outs and new businesses: 71 build-outs started, 45 finished, 84 new businesses.
+- **Coverage:** December 2025 to November 2026, updated monthly around the 28th.
+- **Latest month (November 2026):** 169 build-outs and new businesses: 65 build-outs started, 51 finished, 53 new businesses.
 - **Report with charts:** https://seattlecleanbook.com/reports/seattle-new-commercial-spaces/
 - **DOI (all versions):** [10.5281/zenodo.24675920](https://doi.org/10.5281/zenodo.24675920), archived on Zenodo
 
@@ -15,9 +15,9 @@ The dataset holds totals only. It does not list individual businesses, people, a
 
 | File | Rows | Contents |
 |---|---|---|
-| `monthly_totals.csv` | 11 | One row per month: counts by signal, the total, and the total by facility type. |
-| `monthly_by_facility_type.csv` | 145 | One row per month, signal and facility type. |
-| `monthly_by_neighborhood.csv` | 537 | One row per month, signal and neighborhood. |
+| `monthly_totals.csv` | 12 | One row per month: counts by signal, the total, and the total by facility type. |
+| `monthly_by_facility_type.csv` | 159 | One row per month, signal and facility type. |
+| `monthly_by_neighborhood.csv` | 586 | One row per month, signal and neighborhood. |
 
 ### Columns
 
